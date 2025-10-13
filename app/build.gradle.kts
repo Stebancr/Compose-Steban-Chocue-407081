@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "com.example.counterviews"
-    compileSdk = 36
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.example.counterviews"
-        minSdk = 33
-        targetSdk = 36
+        minSdk = 24
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
 
