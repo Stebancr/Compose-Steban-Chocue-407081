@@ -1,4 +1,4 @@
-package com.example.settings
+package com.example.profile
 
 import org.junit.Test
 

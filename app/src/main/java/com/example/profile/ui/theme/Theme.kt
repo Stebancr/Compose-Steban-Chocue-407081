@@ -1,4 +1,4 @@
-package com.example.settings.ui.theme
+package com.example.profile.ui.theme
 
 import android.app.Activity
 import android.os.Build
@@ -10,9 +10,6 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.sp
 
 private val DarkColorScheme = darkColorScheme(
     primary = Purple80,
@@ -37,7 +34,7 @@ private val LightColorScheme = lightColorScheme(
 )
 
 @Composable
-fun SettingsTheme(
+fun ProfileTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = true,
@@ -59,8 +56,3 @@ fun SettingsTheme(
         content = content
     )
 }
-
-val HeaderTextStyle = TextStyle(
-    fontSize = 28.sp,
-    fontWeight = FontWeight.ExtraBold
-)

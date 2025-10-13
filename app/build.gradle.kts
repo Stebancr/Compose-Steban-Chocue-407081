@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.settings"
+    namespace = "com.example.profile"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.settings"
+        applicationId = "com.example.profile"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

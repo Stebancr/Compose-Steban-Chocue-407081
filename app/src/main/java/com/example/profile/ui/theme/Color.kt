@@ -1,4 +1,4 @@
-package com.example.settings.ui.theme
+package com.example.profile.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

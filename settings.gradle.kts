@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CounterViews"
+rootProject.name = "Profile"
 include(":app")
  
