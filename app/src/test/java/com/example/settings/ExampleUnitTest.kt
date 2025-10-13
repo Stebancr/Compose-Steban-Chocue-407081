@@ -1,4 +1,4 @@
-package com.example.counterviews
+package com.example.settings
 
 import org.junit.Test
 
